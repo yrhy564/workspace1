@@ -1,2 +1,4 @@
 Hello ubuntu
 maria DB
+python
+Git
